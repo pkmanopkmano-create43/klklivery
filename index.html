@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Center Word</title>
+    <style>
+        h1 {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<h1>MOD & LIVERY</h1>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Text Color Example</title>
+</head>
+<body>
+    <h1 style="color: rgb(0, 238, 255);">KLK.GAMING.7</h1>
+    <img src="IMG_20250703_195418_943[1].png" alt="My Image">
+    <h1 style="color: blue;">Free livery download.</h1>
+</body>
+</html>
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>Webpage Background Image</title>
+</head>
+<body background="background.jpg">
+    <h1 style="color:rgb(30, 221, 16); text-align:center;">Welcome to My Website</h1>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Webpage Background Color</title>
+</head>
+<body style="background-color: rgb(240, 14, 70);">
+    <h1 style="text-align:center;">Welcome!</h1>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Font Size Example</title>
+</head>
+<body>
+    <p style="font-size: 50px;">livery</p>
+    <p style="font-size: 60px;">BALAJI BUS</p>
+</body>
+</html>
+<img src="1754487084204.jpg" alt="Sample Image" width="300" height="300">
+ <!DOCTYPE html>
+<html>
+<head>
+    <h1 style="font-size:50px; text-align:center;">⬇️ Download</h1> 
+  <title>Center Image</title>
+    <style>
+        body {
+            text-align: center; /* Centers inline elements like images */
+        }
+        img {
+            width: 300px;   /* optional */
+            height: auto;   /* keeps aspect ratio */
+        }
+    </style>
+</head>
+<body>
+    <h1>AVM BUS</h1>
+    <img src="Picsart_25-07-20_11-25-14-886.png" alt="My Image">
+</body>
+</html>
+
+    <h1 style="font-size:50px; text-align:center;">⬇️ Download</h1>
+</body>
+</html>
+<h1>STD BUS</h1>
+    <img src="Picsart_25-08-30_15-25-37-307.jpg" alt="My Image">
+</body>
+</html>
+<h1 style="font-size:50px; text-align:center;">⬇️ Download</h1>
+ 
+ <a href="https://youtube.com/@klk.gaming.7?si=ifUzLXpj7e4woWI3">SUBSCRIBE</a>
+    
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2 style="margin:0 0 8px 0">Join our new bus livery</h2>
+    <p>THIS LIVERY CREATED BY AATHI</p>
+    <form onsubmit="event.preventDefault(); alert('Thanks!')">
+      <button class="btn" type="submit">Join</button>
+    </form>
+    <div class="small">You can subscribe anytime • Privacy friendly</div>
+  </div>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Image Upload Gallery</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2;--accent:#60a5fa}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial; margin:20px; background:linear-gradient(180deg,#071125 0%, #0c1530 100%);color:#e6eef8}
+    .container{max-width:960px;margin:0 auto}
+    h1{font-size:20px;margin-bottom:8px}
+    p{color:var(--muted);margin-top:0}
+
+    .uploader{background:rgba(255,255,255,0.03);border:1px dashed rgba(255,255,255,0.06);padding:18px;border-radius:12px;display:flex;gap:16px;align-items:center}
+    .dropzone{flex:1;padding:18px;border-radius:8px;background:linear-gradient(180deg,rgba(255,255,255,0.01),transparent);min-height:120px;display:flex;align-items:center;justify-content:center;flex-direction:column;cursor:pointer}
+    .dropzone.dragover{outline:3px solid rgba(96,165,250,0.15);transform:translateY(-2px)}
+    .controls{display:flex;flex-direction:column;gap:8px}
+    .btn{background:var(--accent);color:#05203a;padding:8px 12px;border-radius:8px;border:none;cursor:pointer;font-weight:600}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    .thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;margin-top:14px}
+    .thumb{background:#071427;border-radius:10px;padding:8px;position:relative;overflow:hidden}
+    .thumb img{width:100%;height:120px;object-fit:cover;border-radius:6px}
+    .thumb .meta{margin-top:8px;font-size:12px;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+    .remove{position:absolute;top:8px;right:8px;background:rgba(0,0,0,0.5);border-radius:6px;padding:4px;cursor:pointer}
+
+    .note{margin-top:10px;font-size:13px;color:var(--muted)}
+
+    input[type=file]{display:none}
+
+    @media (max-width:600px){.uploader{flex-direction:column}.controls{flex-direction:row}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Image Upload Gallery</h1>
+    <p>Drag & drop images or click to select. Preview before uploading.</p>
+
+    <div class="uploader">
+      <label class="dropzone" id="dropzone">
+        <div>
+          <strong>Drop images here</strong>
+          <div class="note">or click to choose (JPG, PNG, GIF). Max 8 files.</div>
+        </div>
+        <input id="fileInput" type="file" accept="image/*" multiple>
+      </label>
+
+      <div class="controls">
+        <button id="uploadBtn" class="btn">Upload (simulate)</button>
+        <button id="clearBtn" class="btn ghost">Clear</button>
+      </div>
+    </div>
+
+    <div id="gallery" class="thumbs" aria-live="polite"></div>
+    <div id="status" class="note"></div>
+  </div>
+
+  <script>
+    const dropzone = document.getElementById('dropzone');
+    const fileInput = document.getElementById('fileInput');
+    const gallery = document.getElementById('gallery');
+    const uploadBtn = document.getElementById('uploadBtn');
+    const clearBtn = document.getElementById('clearBtn');
+    const status = document.getElementById('status');
+
+    const MAX_FILES = 8;
+    let files = []; // {file, url, id}
+
+    function prevent(e){e.preventDefault(); e.stopPropagation();}
+
+    ['dragenter','dragover','dragleave','drop'].forEach(evt => {
+      dropzone.addEventListener(evt, prevent);
+    });
+
+    dropzone.addEventListener('dragover', ()=> dropzone.classList.add('dragover'));
+    dropzone.addEventListener('dragleave', ()=> dropzone.classList.remove('dragover'));
+    dropzone.addEventListener('drop', (e)=>{
+      dropzone.classList.remove('dragover');
+      handleFiles(Array.from(e.dataTransfer.files));
+    });
+
+    dropzone.addEventListener('click', ()=> fileInput.click());
+    fileInput.addEventListener('change', ()=> handleFiles(Array.from(fileInput.files)));
+
+    function handleFiles(selected){
+      const images = selected.filter(f => f.type.startsWith('image/'));
+      if(!images.length) return;
+
+      if(files.length + images.length > MAX_FILES){
+        status.textContent = `You can upload up to ${MAX_FILES} images. Currently selected: ${files.length}`;
+        return;
+      }
+
+      images.forEach(img => {
+        const id = crypto.randomUUID ? crypto.randomUUID() : Math.random().toString(36).slice(2,9);
+        const url = URL.createObjectURL(img);
+        files.push({id, file: img, url});
+      });
+      renderGallery();
+      status.textContent = `${files.length} image(s) ready`;
+    }
+
+    function renderGallery(){
+      gallery.innerHTML = '';
+      files.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'thumb';
+
+        const remove = document.createElement('button');
+        remove.className = 'remove';
+        remove.title = 'Remove';
+        remove.innerHTML = '✕';
+        remove.addEventListener('click', ()=> removeFile(item.id));
+
+        const img = document.createElement('img');
+        img.src = item.url;
+        img.alt = item.file.name;
+
+        const meta = document.createElement('div');
+        meta.className = 'meta';
+        meta.innerHTML = `<span title="${item.file.name}">${truncate(item.file.name,18)}</span><span>${formatSize(item.file.size)}</span>`;
+
+        card.appendChild(remove);
+        card.appendChild(img);
+        card.appendChild(meta);
+        gallery.appendChild(card);
+      });
+    }
+
+    function removeFile(id){
+      const idx = files.findIndex(f => f.id === id);
+      if(idx === -1) return;
+      URL.revokeObjectURL(files[idx].url);
+      files.splice(idx,1);
+      renderGallery();
+      status.textContent = `${files.length} image(s) ready`;
+    }
+
+    clearBtn.addEventListener('click', ()=>{
+      files.forEach(f => URL.revokeObjectURL(f.url));
+      files = [];
+      renderGallery();
+      status.textContent = '';
+      fileInput.value = '';
+    });
+
+    uploadBtn.addEventListener('click', async ()=>{
+      if(!files.length){ status.textContent = 'No images to upload.'; return; }
+
+      // Simulate upload: show progress per file
+      uploadBtn.disabled = true;
+      status.textContent = 'Uploading...';
+
+      for(const item of files){
+        await fakeUpload(item);
+      }
+
+      status.textContent = `Uploaded ${files.length} image(s) (simulated).`;
+      uploadBtn.disabled = false;
+    });
+
+    function fakeUpload(item){
+      return new Promise(res => {
+        const t = Math.random()*700 + 400; // ms
+        setTimeout(()=>{
+          // mark thumbnail as uploaded briefly
+          const thumbs = Array.from(document.querySelectorAll('.thumb'));
+          const thumb = thumbs.find(tn => tn.querySelector('img').alt === item.file.name);
+          if(thumb){
+            thumb.style.boxShadow = '0 0 0 3px rgba(96,165,250,0.08)';
+            setTimeout(()=> thumb.style.boxShadow = '', 500);
+          }
+          res();
+        }, t);
+      });
+    }
+
+    function formatSize(bytes){
+      if(bytes < 1024) return bytes + ' B';
+      if(bytes < 1024*1024) return Math.round(bytes/1024) + ' KB';
+      return (bytes/1024/1024).toFixed(2) + ' MB';
+    }
+
+    function truncate(s,n){ return s.length>n ? s.slice(0,n-1)+'…' : s }
+
+    // accessibility: allow keyboard removal when focus on thumbs
+    gallery.addEventListener('keydown', (e)=>{
+      if(e.key === 'Delete' || e.key === 'Backspace'){
+        const focused = document.activeElement.closest('.thumb');
+        if(focused){
+          const name = focused.querySelector('img').alt;
+          const item = files.find(x=>x.file.name===name);
+          if(item) removeFile(item.id);
+        }
+      }
+    });
+  </script>
+</body>
+</html>
+ 
